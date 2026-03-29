@@ -177,20 +177,4 @@ Upload:
 
 ---
 
-# 🎯 FINAL ADVICE
-
-👉 Don’t overcomplicate  
-👉 Don’t add new features  
-👉 Focus on clarity  
-
----
-
-# 💬 If you want
-
-I can:
-- Make your **PDF content ready-made (copy paste)**  
-- Help you **record script perfectly**  
-- Review your GitHub  
-
-Just tell me 👍
 
